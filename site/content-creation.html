@@ -1,16 +1,18 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Fashion & lifestyle content by Landon Cuny (@landondresses) — 160M+ views and 40K+ followers across Instagram, TikTok, and YouTube.">
+<meta name="description" content="Fashion & lifestyle content by Landon Cuny (@landondresses) — 180M+ views and 40K+ followers across Instagram, TikTok, and YouTube.">
 <link rel="icon" type="image/png" href="images/content-logo.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Content Creation — Landon Cuny">
-<meta property="og:description" content="Fashion & lifestyle content by Landon Cuny (@landondresses) — 160M+ views and 40K+ followers across Instagram, TikTok, and YouTube.">
+<meta property="og:description" content="Fashion & lifestyle content by Landon Cuny (@landondresses) — 180M+ views and 40K+ followers across Instagram, TikTok, and YouTube.">
 <meta property="og:image" content="images/content-logo.png">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="site.css">
 <script src="./support.js"></script>
+<script defer src="nav.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
@@ -25,16 +27,6 @@
   html { scroll-behavior: smooth; }
   body { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Satoshi', -apple-system, sans-serif; background: #FAF8F5; color: #1C1917; line-height: 1.6; overflow-x: hidden; }
 
-  @media (max-width: 860px) {
-    nav { padding: 1rem 1.25rem !important; }
-    nav > div { flex-wrap: wrap; gap: 1rem !important; row-gap: 0.5rem; justify-content: flex-end; }
-    nav a { font-size: 0.82rem !important; }
-    [style*="grid-template-columns: 1fr 1fr"],
-    [style*="grid-template-columns: 320px 1fr"],
-    [style*="grid-template-columns: repeat(2"],
-    [style*="grid-template-columns: repeat(3"],
-    [style*="grid-template-columns: repeat(4"] { grid-template-columns: 1fr !important; }
-  }
   body::before { content: ''; position: fixed; inset: 0; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E"); opacity: 0.03; pointer-events: none; z-index: 1000; }
   @keyframes heroReveal { to { opacity: 1; transform: translateY(0); } }
   .video-card { transition: transform 0.5s cubic-bezier(0.23,1,0.32,1), box-shadow 0.5s ease; }
@@ -46,12 +38,13 @@
 
 <nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 1.25rem 3rem; display: flex; justify-content: space-between; align-items: center; background: rgba(250,248,245,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid #E7E5E4">
   <a href="/" style="font-family: 'Instrument Serif', Georgia, serif; font-size: 1.5rem; color: #1C1917; text-decoration: none" style-hover="color: #DC2626">Landon</a>
-  <div style="display: flex; gap: 2rem; align-items: center">
+  <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
+  <div id="site-menu" style="display: flex; gap: 2rem; align-items: center">
     <a href="/pacsun" style="color: #57534E; text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.3s ease" style-hover="color: #DC2626">Pacsun</a>
-    <a href="/content-creation" style="color: #1C1917; text-decoration: none; font-size: 0.9rem; font-weight: 500; border-bottom: 2px solid #DC2626; padding-bottom: 2px">Content</a>
-    <a href="/whit-education" style="color: #57534E; text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.3s ease" style-hover="color: #DC2626">WHIT</a>
+    <a href="/content-creation" aria-current="page" style="color: #1C1917; text-decoration: none; font-size: 0.9rem; font-weight: 500; border-bottom: 2px solid #DC2626; padding-bottom: 2px">Content</a>
     <a href="/brand-partnerships" style="color: #57534E; text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.3s ease" style-hover="color: #DC2626">Brands</a>
-    <a href="/campus" style="color: #57534E; text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.3s ease" style-hover="color: #DC2626">Campus</a>
+    <a href="/whit-education" style="color: #57534E; text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.3s ease" style-hover="color: #DC2626">WHIT</a>
+    <a href="/campus" style="color: #57534E; text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.3s ease" style-hover="color: #DC2626">Leadership</a>
     <a href="/#about" style="color: #57534E; text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.3s ease" style-hover="color: #DC2626">About</a>
     <a href="/#contact" style="background: #DC2626; color: #FAF8F5; padding: 0.6rem 1.25rem; border-radius: 100px; font-weight: 500; font-size: 0.9rem; text-decoration: none; white-space: nowrap; transition: all 0.3s ease" style-hover="background: #1C1917; transform: translateY(-2px)">Let's Talk</a>
   </div>
@@ -74,7 +67,7 @@
         <span style="font-size: 0.8rem; color: #78716C; text-transform: uppercase; letter-spacing: 0.1em; margin-top: 0.3rem">Followers</span>
       </div>
       <div style="display: flex; flex-direction: column">
-        <span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 2.75rem; line-height: 1">160M+</span>
+        <span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 2.75rem; line-height: 1">180M+</span>
         <span style="font-size: 0.8rem; color: #78716C; text-transform: uppercase; letter-spacing: 0.1em; margin-top: 0.3rem">Total Views</span>
       </div>
       <div style="display: flex; flex-direction: column">
